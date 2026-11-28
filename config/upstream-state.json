@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/check-upstream.yml. Records what has already been seen on download.qt.io so only real changes are reported.",
-  "last_committed": "2026-11-27T15:21:11+00:00",
+  "last_committed": "2026-11-28T14:22:11+00:00",
   "known_lines": [
     "6.10",
     "6.11",
@@ -136,6 +136,13 @@
           "module": "qtmultimedia",
           "upstream_date": "27-Nov-2026 13:53",
           "first_seen": "2026-11-27T15:21:04+00:00"
+        },
+        "CVE-2026-123706-qtdeclarative-6.12.diff": {
+          "kind": "patch",
+          "module": "qtdeclarative",
+          "sha256": "861bf7fb260897b13f2fdd36924be2eddd63f10a14c90b735b0627d1252192dc",
+          "upstream_date": "27-Nov-2026 10:50",
+          "first_seen": "2026-11-28T14:22:06+00:00"
         }
       }
     },
@@ -565,6 +572,13 @@
           "module": "qtconnectivity",
           "upstream_date": "17-Nov-2026 11:35",
           "first_seen": "2026-11-17T14:41:55+00:00"
+        },
+        "CVE-2026-123706-qtdeclarative-6.8.diff": {
+          "kind": "patch",
+          "module": "qtdeclarative",
+          "sha256": "f3dd7d9703ed1cfb3a00359a45e5d775485f5e3ba417d068879edf8531e97364",
+          "upstream_date": "27-Nov-2026 10:50",
+          "first_seen": "2026-11-28T14:22:06+00:00"
         }
       }
     }
