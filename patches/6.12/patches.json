@@ -34,6 +34,15 @@
       "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-105924-qtbase-6.12.diff",
       "upstream_date": "26-Oct-2026 11:25",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-123706-qtdeclarative-6.12.diff",
+      "cve": "CVE-2026-123706",
+      "module": "qtdeclarative",
+      "sha256": "861bf7fb260897b13f2fdd36924be2eddd63f10a14c90b735b0627d1252192dc",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-123706-qtdeclarative-6.12.diff",
+      "upstream_date": "27-Nov-2026 10:50",
+      "added": "2026-11-28T14:22:06+00:00"
     }
   ]
 }
