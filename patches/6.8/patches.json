@@ -488,6 +488,39 @@
       "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-107590-qt5compat-6.8.diff",
       "upstream_date": "26-Oct-2026 11:26",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-105939-qtwebsockets-6.8-00001.diff",
+      "cve": "CVE-2026-105939",
+      "module": "qtwebsockets",
+      "sha256": "6fb4e8213a83116802ab828c97eff477628a060d099c21da95a609d004ecf352",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-105939-qtwebsockets-6.8.zip#CVE-2026-105939-qtwebsockets-6.8-00001.diff",
+      "archive": "CVE-2026-105939-qtwebsockets-6.8.zip",
+      "archive_sha256": "cec77ce2dcddd76c640a1fc17763e9617ae8744950171b66eb6c310055999889",
+      "upstream_date": "03-Dec-2026 15:30",
+      "added": "2026-12-04T06:09:33+00:00"
+    },
+    {
+      "file": "CVE-2026-105939-qtwebsockets-6.8-00002.diff",
+      "cve": "CVE-2026-105939",
+      "module": "qtwebsockets",
+      "sha256": "d59737af05edabd9b23378c8e76ed95fb045f9730df8ca38172696cadcb38c34",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-105939-qtwebsockets-6.8.zip#CVE-2026-105939-qtwebsockets-6.8-00002.diff",
+      "archive": "CVE-2026-105939-qtwebsockets-6.8.zip",
+      "archive_sha256": "cec77ce2dcddd76c640a1fc17763e9617ae8744950171b66eb6c310055999889",
+      "upstream_date": "03-Dec-2026 15:30",
+      "added": "2026-12-04T06:09:33+00:00"
+    },
+    {
+      "file": "CVE-2026-105939-qtwebsockets-6.8-00003.diff",
+      "cve": "CVE-2026-105939",
+      "module": "qtwebsockets",
+      "sha256": "b8ef571854f1ad2ce8db889edc7403366a223d5e6b37bf9e2b552241a8c5f140",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-105939-qtwebsockets-6.8.zip#CVE-2026-105939-qtwebsockets-6.8-00003.diff",
+      "archive": "CVE-2026-105939-qtwebsockets-6.8.zip",
+      "archive_sha256": "cec77ce2dcddd76c640a1fc17763e9617ae8744950171b66eb6c310055999889",
+      "upstream_date": "03-Dec-2026 15:30",
+      "added": "2026-12-04T06:09:33+00:00"
     }
   ]
 }
