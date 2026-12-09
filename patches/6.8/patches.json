@@ -488,6 +488,149 @@
       "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-107590-qt5compat-6.8.diff",
       "upstream_date": "26-Oct-2026 11:26",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0001.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "e3cef092615ea59869f6a8018589293551affe5436cc19c6bbadcf5726497c9c",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0001.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0002.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "76b8f297045f60a2a4efcf002933fc75e6cb4a13369a7a8a7117b47c9cac5bb7",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0002.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0003.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "944a70eb86db0fb6bc2a6bc2827921f94bbc502b971edc22190dce13b844f8e9",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0003.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0004.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "4c5a81b6b3a6d238b345023897f91912bee6e61fd9a68930268a968282629fe6",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0004.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0005.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "8b13375427cf7751c679146aeb58612937fbbacdadaabaf7a040f5ad9b78e43d",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0005.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0006.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "8d4cdfa3f246acce9e471d127b31ee65f7919d35df8c8da412c11a4e6d08ba23",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0006.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0007.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "5d64a5cc75091422eb8b3827369b587237fa82f3c31a586c403effbf24f66e9e",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0007.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0008.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "42dc7e209b95fa6aa6c237b98dbcf873566bc4fb97ee749f99550afc7734e114",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0008.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0009.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "1c4fc3f4ca43b40ed9a44635f7463459a1dce61b9e7acd79075c5869a82f5ef0",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0009.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0010.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "16f416bdc10bdc390fcdec2fa6b3225c241fdce83bbf626209078d8391ae93ab",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0010.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0011.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "461db4c2eea4a9a385edf474ded966f1fbb95c25c32a0c7e09dc60c5f4acfbda",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0011.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0012.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "d3c3861b380a4f50d757563d82efa84943cb34957d776a5be9bcd187b2db328a",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0012.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
+    },
+    {
+      "file": "CVE-2026-131915-qtbase-6.8-0013.diff",
+      "cve": "CVE-2026-131915",
+      "module": "qtbase",
+      "sha256": "dceb610b2345917d75be908b7a6a053277dac3c4ade7c0684df2d66243d9dfa1",
+      "source": "https://download.qt.io/archive/qt/6.8/CVE-2026-131915-qtbase-6.8.zip#CVE-2026-131915-qtbase-6.8-0013.diff",
+      "archive": "CVE-2026-131915-qtbase-6.8.zip",
+      "archive_sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+      "upstream_date": "08-Dec-2026 19:01",
+      "added": "2026-12-09T19:09:19+00:00"
     }
   ]
 }
