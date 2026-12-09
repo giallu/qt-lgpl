@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/check-upstream.yml. Records what has already been seen on download.qt.io so only real changes are reported.",
-  "last_committed": "2026-12-08T16:55:50+00:00",
+  "last_committed": "2026-12-09T19:09:24+00:00",
   "known_lines": [
     "6.10",
     "6.11",
@@ -150,6 +150,28 @@
           "sha256": "98633a6daea54f1702533d6b88976c1d8b16e3c4d6df8a3fea1249707037f397",
           "upstream_date": "07-Dec-2026 22:38",
           "first_seen": "2026-12-08T16:55:41+00:00"
+        },
+        "CVE-2026-131915-qtbase-6.12.zip": {
+          "kind": "patchset",
+          "module": "qtbase",
+          "sha256": "64bfab449fcbd12eee825eb41c1351c1c106d02646e23f66ea7758e07c1ef193",
+          "upstream_date": "08-Dec-2026 19:01",
+          "members": [
+            "CVE-2026-131915-qtbase-6.12-0001.diff",
+            "CVE-2026-131915-qtbase-6.12-0002.diff",
+            "CVE-2026-131915-qtbase-6.12-0003.diff",
+            "CVE-2026-131915-qtbase-6.12-0004.diff",
+            "CVE-2026-131915-qtbase-6.12-0005.diff",
+            "CVE-2026-131915-qtbase-6.12-0006.diff",
+            "CVE-2026-131915-qtbase-6.12-0007.diff",
+            "CVE-2026-131915-qtbase-6.12-0008.diff",
+            "CVE-2026-131915-qtbase-6.12-0009.diff",
+            "CVE-2026-131915-qtbase-6.12-0010.diff",
+            "CVE-2026-131915-qtbase-6.12-0011.diff",
+            "CVE-2026-131915-qtbase-6.12-0012.diff",
+            "CVE-2026-131915-qtbase-6.12-0013.diff"
+          ],
+          "first_seen": "2026-12-09T19:09:19+00:00"
         }
       }
     },
@@ -605,6 +627,28 @@
           "sha256": "f49a4db7f4eafbeb5f8e0945f21d19ab672df3528646277762db698db85b9c33",
           "upstream_date": "07-Dec-2026 22:38",
           "first_seen": "2026-12-08T16:55:41+00:00"
+        },
+        "CVE-2026-131915-qtbase-6.8.zip": {
+          "kind": "patchset",
+          "module": "qtbase",
+          "sha256": "c5a16f5c9a0ecc9298568d34c928f4d108bfcf6f63eb513997fe1ed3d150ea33",
+          "upstream_date": "08-Dec-2026 19:01",
+          "members": [
+            "CVE-2026-131915-qtbase-6.8-0001.diff",
+            "CVE-2026-131915-qtbase-6.8-0002.diff",
+            "CVE-2026-131915-qtbase-6.8-0003.diff",
+            "CVE-2026-131915-qtbase-6.8-0004.diff",
+            "CVE-2026-131915-qtbase-6.8-0005.diff",
+            "CVE-2026-131915-qtbase-6.8-0006.diff",
+            "CVE-2026-131915-qtbase-6.8-0007.diff",
+            "CVE-2026-131915-qtbase-6.8-0008.diff",
+            "CVE-2026-131915-qtbase-6.8-0009.diff",
+            "CVE-2026-131915-qtbase-6.8-0010.diff",
+            "CVE-2026-131915-qtbase-6.8-0011.diff",
+            "CVE-2026-131915-qtbase-6.8-0012.diff",
+            "CVE-2026-131915-qtbase-6.8-0013.diff"
+          ],
+          "first_seen": "2026-12-09T19:09:19+00:00"
         }
       }
     }
