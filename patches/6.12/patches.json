@@ -34,6 +34,15 @@
       "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-105924-qtbase-6.12.diff",
       "upstream_date": "26-Oct-2026 11:25",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-124650-qtbase-6.12.diff",
+      "cve": "CVE-2026-124650",
+      "module": "qtbase",
+      "sha256": "812f1e21def071abf5289fb6a117c055bafcbece00c1b7a16426d5a32cae1e40",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-124650-qtbase-6.12.diff",
+      "upstream_date": "14-Dec-2026 08:40",
+      "added": "2026-12-14T22:59:13+00:00"
     }
   ]
 }
