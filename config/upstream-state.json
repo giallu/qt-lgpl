@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/check-upstream.yml. Records what has already been seen on download.qt.io so only real changes are reported.",
-  "last_committed": "2026-12-14T22:59:21+00:00",
+  "last_committed": "2026-12-16T16:09:14+00:00",
   "known_lines": [
     "6.10",
     "6.11",
@@ -189,7 +189,8 @@
         "6.8.2",
         "6.8.3",
         "6.8.4",
-        "6.8.5"
+        "6.8.5",
+        "6.8.6"
       ],
       "files": {
         "CVE-2025-23050-qtconnectivity-6.8.diff": {
