@@ -34,6 +34,24 @@
       "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-105924-qtbase-6.12.diff",
       "upstream_date": "26-Oct-2026 11:25",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-134946-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-134946",
+      "module": "qtbase",
+      "sha256": "0e8ed0640ebe206ccf34a28a2945c64d6e81b8b2af6ef889df908fed4b80ea33",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-134946-qtbase-6.12-0001.diff",
+      "upstream_date": "21-Dec-2026 14:41",
+      "added": "2026-12-22T12:50:53+00:00"
+    },
+    {
+      "file": "CVE-2026-134946-qtbase-6.12-0002.diff",
+      "cve": "CVE-2026-134946",
+      "module": "qtbase",
+      "sha256": "a15984e72363a52334c0c15965e61dc7bc1c33e53a752b2365cdef247b62caf8",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-134946-qtbase-6.12-0002.diff",
+      "upstream_date": "21-Dec-2026 14:41",
+      "added": "2026-12-22T12:50:53+00:00"
     }
   ]
 }
