@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/check-upstream.yml. Records what has already been seen on download.qt.io so only real changes are reported.",
-  "last_committed": "2026-12-28T14:37:21+00:00",
+  "last_committed": "2026-12-29T13:45:45+00:00",
   "known_lines": [
     "6.10",
     "6.11",
@@ -205,6 +205,82 @@
           "module": "qtinterfaceframework",
           "upstream_date": "28-Dec-2026 13:34",
           "first_seen": "2026-12-28T14:36:59+00:00"
+        },
+        "CVE-2026-124632-qtbase-6.12.zip": {
+          "kind": "patchset",
+          "module": "qtbase",
+          "sha256": "a3218e14cf7774af1f34eb91a4e12784a39d9f2071944c3a79d46920e0382ea1",
+          "upstream_date": "28-Dec-2026 11:11",
+          "members": [
+            "CVE-2026-124632-qtbase-6.12-0001.diff",
+            "CVE-2026-124632-qtbase-6.12-0002.diff"
+          ],
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-124670-qtbase-6.12.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "993669d7b1ce35ca6d42721037333cc0b47dba4713427f2ef2449de10cf07021",
+          "upstream_date": "28-Dec-2026 11:12",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141237-qtremoteobjects-6.12.zip": {
+          "kind": "patchset",
+          "module": "qtremoteobjects",
+          "sha256": "6d9edc8fcbf767fe03f84dd8ce5e64cc9ad3a59af634785b1807ed4fadf7734a",
+          "upstream_date": "28-Dec-2026 11:41",
+          "members": [
+            "CVE-2026-141237-qtremoteobjects-6.12-00001.diff",
+            "CVE-2026-141237-qtremoteobjects-6.12-00002.diff",
+            "CVE-2026-141237-qtremoteobjects-6.12-00003.diff"
+          ],
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-127017-qtremoteobjects-6.12.diff": {
+          "kind": "patch",
+          "module": "qtremoteobjects",
+          "sha256": "bbf05d62fc99c9a5165403720312e908f8ebe9ea3027bb2c56c61fbe370fb37d",
+          "upstream_date": "28-Dec-2026 11:50",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141140-qtremoteobjects-6.12.zip": {
+          "kind": "patchset",
+          "module": "qtremoteobjects",
+          "sha256": "aadeda392b597e36e96cc18e682061263c6195b039f245bb67da51beccc5058b",
+          "upstream_date": "28-Dec-2026 12:05",
+          "members": [
+            "CVE-2026-141140-qtremoteobjects-6.12-00001.diff",
+            "CVE-2026-141140-qtremoteobjects-6.12-00002.diff",
+            "CVE-2026-141140-qtremoteobjects-6.12-00003.diff"
+          ],
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134929-qtbase-6.12-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "d54adc744163fb32bf93696feb84333521baa4cc5d5a9be877c661ce3e140d0f",
+          "upstream_date": "28-Dec-2026 12:15",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134930-qtbase-6.12-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "5ddf18257499ac55e82665a3fd523645f28e13aae2c894543bc47a7ad85c7a71",
+          "upstream_date": "28-Dec-2026 12:15",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141946-qtbase-6.12-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "71f9fc2389101d14df87ebf31e341dcf2c75c0a18171d88ecbea31c722e65bad",
+          "upstream_date": "28-Dec-2026 14:13",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-150057-qthttpserver-6.12-0001.diff": {
+          "kind": "not-built",
+          "module": "qthttpserver",
+          "upstream_date": "29-Dec-2026 09:53",
+          "first_seen": "2026-12-29T13:45:20+00:00"
         }
       }
     },
@@ -702,6 +778,78 @@
           "module": "qtinterfaceframework",
           "upstream_date": "28-Dec-2026 13:34",
           "first_seen": "2026-12-28T14:36:59+00:00"
+        },
+        "CVE-2026-124632-qtbase-6.8-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "874c912879ac2c614cc9ae011280760b7da42e85e0c2833db9193fd273d6c9ac",
+          "upstream_date": "28-Dec-2026 11:11",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-124670-qtbase-6.8.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "28108938048e80ed9be1284fee27c5fd3c52b6c5ae199dbcab02f3e4ddd91c37",
+          "upstream_date": "28-Dec-2026 11:12",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141237-qtremoteobjects-6.8.zip": {
+          "kind": "patchset",
+          "module": "qtremoteobjects",
+          "sha256": "bcda3fe5596a2d853e5df7958fb97f9f8a6e99f79eea6a3b1a9600339fb31caf",
+          "upstream_date": "28-Dec-2026 11:41",
+          "members": [
+            "CVE-2026-141237-qtremoteobjects-6.8-00001.diff",
+            "CVE-2026-141237-qtremoteobjects-6.8-00002.diff",
+            "CVE-2026-141237-qtremoteobjects-6.8-00003.diff"
+          ],
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-127017-qtremoteobjects-6.8.diff": {
+          "kind": "patch",
+          "module": "qtremoteobjects",
+          "sha256": "426449a1491a5656d0458bce5af6d22824fccd6699276187cf4e0c9d474b044a",
+          "upstream_date": "28-Dec-2026 11:50",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141140-qtremoteobjects-6.8.zip": {
+          "kind": "patchset",
+          "module": "qtremoteobjects",
+          "sha256": "35041bea8a19e68fa30a4ade6490264b5e33ad31f5d97dc5c929b6d1b2759737",
+          "upstream_date": "28-Dec-2026 12:05",
+          "members": [
+            "CVE-2026-141140-qtremoteobjects-6.8-00001.diff",
+            "CVE-2026-141140-qtremoteobjects-6.8-00002.diff",
+            "CVE-2026-141140-qtremoteobjects-6.8-00003.diff"
+          ],
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134929-qtbase-6.8-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "77a38892e0d38a39ea8e941c05afd63cb99fb63c290031afe3e963e57f3883ec",
+          "upstream_date": "28-Dec-2026 12:15",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134930-qtbase-6.8-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "80355c0fdd98f303c6448a5ff1a4acb38e0cbcd55e773961ad9c40cfaaaf1491",
+          "upstream_date": "28-Dec-2026 12:15",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-141946-qtbase-6.8-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "fcfafdb64c84a1927958911fad7bcfa5e2d5a1548d47973443d651c6c474f0dc",
+          "upstream_date": "28-Dec-2026 14:13",
+          "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-150057-qthttpserver-6.8-0001.diff": {
+          "kind": "not-built",
+          "module": "qthttpserver",
+          "upstream_date": "29-Dec-2026 09:53",
+          "first_seen": "2026-12-29T13:45:20+00:00"
         }
       }
     }
