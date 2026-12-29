@@ -34,6 +34,139 @@
       "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-105924-qtbase-6.12.diff",
       "upstream_date": "26-Oct-2026 11:25",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-124632-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-124632",
+      "module": "qtbase",
+      "sha256": "5c8d6eef3ec33c8c2b5119ab25edd134e91f12cb852ebb999baaf8a0dd4119a0",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-124632-qtbase-6.12.zip#CVE-2026-124632-qtbase-6.12-0001.diff",
+      "archive": "CVE-2026-124632-qtbase-6.12.zip",
+      "archive_sha256": "a3218e14cf7774af1f34eb91a4e12784a39d9f2071944c3a79d46920e0382ea1",
+      "upstream_date": "28-Dec-2026 11:11",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-124632-qtbase-6.12-0002.diff",
+      "cve": "CVE-2026-124632",
+      "module": "qtbase",
+      "sha256": "3bd4eddb66b774d98de7c25c268eb1344c48c58e3b2bf9a4c22e76202255e751",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-124632-qtbase-6.12.zip#CVE-2026-124632-qtbase-6.12-0002.diff",
+      "archive": "CVE-2026-124632-qtbase-6.12.zip",
+      "archive_sha256": "a3218e14cf7774af1f34eb91a4e12784a39d9f2071944c3a79d46920e0382ea1",
+      "upstream_date": "28-Dec-2026 11:11",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-124670-qtbase-6.12.diff",
+      "cve": "CVE-2026-124670",
+      "module": "qtbase",
+      "sha256": "993669d7b1ce35ca6d42721037333cc0b47dba4713427f2ef2449de10cf07021",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-124670-qtbase-6.12.diff",
+      "upstream_date": "28-Dec-2026 11:12",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141237-qtremoteobjects-6.12-00001.diff",
+      "cve": "CVE-2026-141237",
+      "module": "qtremoteobjects",
+      "sha256": "d746d5ba2c59f66f957df4aef9b61915e1df3aedc0b488cc3ada7b81e25f0694",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141237-qtremoteobjects-6.12.zip#CVE-2026-141237-qtremoteobjects-6.12-00001.diff",
+      "archive": "CVE-2026-141237-qtremoteobjects-6.12.zip",
+      "archive_sha256": "6d9edc8fcbf767fe03f84dd8ce5e64cc9ad3a59af634785b1807ed4fadf7734a",
+      "upstream_date": "28-Dec-2026 11:41",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141237-qtremoteobjects-6.12-00002.diff",
+      "cve": "CVE-2026-141237",
+      "module": "qtremoteobjects",
+      "sha256": "a26aa8124abd668fb009c5d5a30d4c3e50c15f7413def31dd053605429776ce9",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141237-qtremoteobjects-6.12.zip#CVE-2026-141237-qtremoteobjects-6.12-00002.diff",
+      "archive": "CVE-2026-141237-qtremoteobjects-6.12.zip",
+      "archive_sha256": "6d9edc8fcbf767fe03f84dd8ce5e64cc9ad3a59af634785b1807ed4fadf7734a",
+      "upstream_date": "28-Dec-2026 11:41",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141237-qtremoteobjects-6.12-00003.diff",
+      "cve": "CVE-2026-141237",
+      "module": "qtremoteobjects",
+      "sha256": "3521407810c3c13fcbcea20e93387be58b2d3626c95071610c8928282c287278",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141237-qtremoteobjects-6.12.zip#CVE-2026-141237-qtremoteobjects-6.12-00003.diff",
+      "archive": "CVE-2026-141237-qtremoteobjects-6.12.zip",
+      "archive_sha256": "6d9edc8fcbf767fe03f84dd8ce5e64cc9ad3a59af634785b1807ed4fadf7734a",
+      "upstream_date": "28-Dec-2026 11:41",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-127017-qtremoteobjects-6.12.diff",
+      "cve": "CVE-2026-127017",
+      "module": "qtremoteobjects",
+      "sha256": "bbf05d62fc99c9a5165403720312e908f8ebe9ea3027bb2c56c61fbe370fb37d",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-127017-qtremoteobjects-6.12.diff",
+      "upstream_date": "28-Dec-2026 11:50",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141140-qtremoteobjects-6.12-00001.diff",
+      "cve": "CVE-2026-141140",
+      "module": "qtremoteobjects",
+      "sha256": "8c3f9df4333209b36e76ccd6bb883adf9a9501e59b75cfb873f2920c85ed910f",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141140-qtremoteobjects-6.12.zip#CVE-2026-141140-qtremoteobjects-6.12-00001.diff",
+      "archive": "CVE-2026-141140-qtremoteobjects-6.12.zip",
+      "archive_sha256": "aadeda392b597e36e96cc18e682061263c6195b039f245bb67da51beccc5058b",
+      "upstream_date": "28-Dec-2026 12:05",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141140-qtremoteobjects-6.12-00002.diff",
+      "cve": "CVE-2026-141140",
+      "module": "qtremoteobjects",
+      "sha256": "5d57563d70fca12c1c5da47fce7699f1fa3da5ca242c382fcc7826c2f9a98667",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141140-qtremoteobjects-6.12.zip#CVE-2026-141140-qtremoteobjects-6.12-00002.diff",
+      "archive": "CVE-2026-141140-qtremoteobjects-6.12.zip",
+      "archive_sha256": "aadeda392b597e36e96cc18e682061263c6195b039f245bb67da51beccc5058b",
+      "upstream_date": "28-Dec-2026 12:05",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141140-qtremoteobjects-6.12-00003.diff",
+      "cve": "CVE-2026-141140",
+      "module": "qtremoteobjects",
+      "sha256": "921c4c9f201e6fbcbd376dfa1f714382d14818d2f389d0fd8cc2b5edbc18e06d",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141140-qtremoteobjects-6.12.zip#CVE-2026-141140-qtremoteobjects-6.12-00003.diff",
+      "archive": "CVE-2026-141140-qtremoteobjects-6.12.zip",
+      "archive_sha256": "aadeda392b597e36e96cc18e682061263c6195b039f245bb67da51beccc5058b",
+      "upstream_date": "28-Dec-2026 12:05",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-134929-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-134929",
+      "module": "qtbase",
+      "sha256": "d54adc744163fb32bf93696feb84333521baa4cc5d5a9be877c661ce3e140d0f",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-134929-qtbase-6.12-0001.diff",
+      "upstream_date": "28-Dec-2026 12:15",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-134930-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-134930",
+      "module": "qtbase",
+      "sha256": "5ddf18257499ac55e82665a3fd523645f28e13aae2c894543bc47a7ad85c7a71",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-134930-qtbase-6.12-0001.diff",
+      "upstream_date": "28-Dec-2026 12:15",
+      "added": "2026-12-29T13:45:20+00:00"
+    },
+    {
+      "file": "CVE-2026-141946-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-141946",
+      "module": "qtbase",
+      "sha256": "71f9fc2389101d14df87ebf31e341dcf2c75c0a18171d88ecbea31c722e65bad",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-141946-qtbase-6.12-0001.diff",
+      "upstream_date": "28-Dec-2026 14:13",
+      "added": "2026-12-29T13:45:20+00:00"
     }
   ]
 }
