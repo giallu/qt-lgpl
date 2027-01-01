@@ -34,6 +34,15 @@
       "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-105924-qtbase-6.12.diff",
       "upstream_date": "26-Oct-2026 11:25",
       "added": "2026-10-27T10:42:52+00:00"
+    },
+    {
+      "file": "CVE-2026-134944-qtbase-6.12-0001.diff",
+      "cve": "CVE-2026-134944",
+      "module": "qtbase",
+      "sha256": "d6473b8cbead47c0fcad4e24aec3ca59886be4736108366018033fdabfde582e",
+      "source": "https://download.qt.io/official_releases/qt/6.12/CVE-2026-134944-qtbase-6.12-0001.diff",
+      "upstream_date": "31-Dec-2026 11:16",
+      "added": "2027-01-01T13:49:27+00:00"
     }
   ]
 }
