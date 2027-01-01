@@ -1,6 +1,6 @@
 {
   "_comment": "Maintained by .github/workflows/check-upstream.yml. Records what has already been seen on download.qt.io so only real changes are reported.",
-  "last_committed": "2026-12-29T13:45:45+00:00",
+  "last_committed": "2027-01-01T13:49:34+00:00",
   "known_lines": [
     "6.10",
     "6.11",
@@ -281,6 +281,13 @@
           "module": "qthttpserver",
           "upstream_date": "29-Dec-2026 09:53",
           "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134944-qtbase-6.12-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "d6473b8cbead47c0fcad4e24aec3ca59886be4736108366018033fdabfde582e",
+          "upstream_date": "31-Dec-2026 11:16",
+          "first_seen": "2027-01-01T13:49:27+00:00"
         }
       }
     },
@@ -850,6 +857,13 @@
           "module": "qthttpserver",
           "upstream_date": "29-Dec-2026 09:53",
           "first_seen": "2026-12-29T13:45:20+00:00"
+        },
+        "CVE-2026-134944-qtbase-6.8-0001.diff": {
+          "kind": "patch",
+          "module": "qtbase",
+          "sha256": "850df3289d4bab4e5f9a16f603258ed13c4971159aaa19fc07df833599878bab",
+          "upstream_date": "31-Dec-2026 11:16",
+          "first_seen": "2027-01-01T13:49:27+00:00"
         }
       }
     }
